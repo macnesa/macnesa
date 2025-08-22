@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![wakatime](https://wakatime.com/badge/user/dd535d14-33ed-4b82-b46a-765888f07983.svg)](https://wakatime.com/@dd535d14-33ed-4b82-b46a-765888f07983)
+
 <!--
 **macnesa/macnesa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
